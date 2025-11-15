@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Vocabulary Journey - English Session</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="canvas-container"></div>
+    
+    <!-- Navigation Controls -->
+    <div class="navigation">
+        <button id="prevBtn" class="nav-btn">◀ Previous</button>
+        <span id="slideCounter" class="slide-counter">1 / 16</span>
+        <button id="nextBtn" class="nav-btn">Next ▶</button>
+    </div>
+
+    <!-- Slide 1: Welcome -->
+    <div class="slide active" id="slide1">
+        <div class="slide-content">
+            <h1 class="neon-title">Welcome to Our English Session</h1>
+            <p class="subtitle">Embark on a Journey Through Vocabulary!</p>
+            <p class="subtext">Get ready to explore words in the cosmos of language.</p>
+        </div>
+    </div>
+
+    <!-- Slide 2: Riddle -->
+    <div class="slide" id="slide2">
+        <div class="slide-content">
+            <h1 class="neon-title">Solve the Riddle to Unlock the Vocab!</h1>
+            <div class="riddle-container">
+                <p class="riddle-text" id="riddleText"></p>
+                <p class="hint">Hint: Think of chemistry or history!</p>
+                <button id="revealBtn" class="reveal-btn">Reveal Answer</button>
+                <p class="answer" id="riddleAnswer" style="display: none;">Answer: <span class="highlight">Catalyst</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 3: Arbitrary -->
+    <div class="slide" id="slide3">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb3">
+                <h1 class="word-title">Arbitrary</h1>
+                <p class="word-type">(Adjective)</p>
+            </div>
+            <div class="word-details" id="details3">
+                <p class="definition"><strong>Definition:</strong> Unreasonable; based on one's wishes or whims without regard for reason or fairness.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>Capricious, high-handed, autocratic</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>Reasoned, rational, objective, equitable</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• A judge may be criticized for rulings that appear to be arbitrary and without legal precedent.</p>
+                    <p>• I don't know why I chose that one; it was a completely arbitrary decision.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 4: Catalyst -->
+    <div class="slide" id="slide4">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb4">
+                <h1 class="word-title">Catalyst</h1>
+                <p class="word-type">(Noun)</p>
+            </div>
+            <div class="word-details" id="details4">
+                <p class="definition"><strong>Definition:</strong> A substance that causes or hastens a chemical reaction; any agent that causes change.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>Stimulus, spur, instigator</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>Inhibitor</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• Enzymes are catalysts that aid in the digestion of food.</p>
+                    <p>• The bombing attack was the catalyst for war.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 5: Facilitate -->
+    <div class="slide" id="slide5">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb5">
+                <h1 class="word-title">Facilitate</h1>
+                <p class="word-type">(Verb)</p>
+            </div>
+            <div class="word-details" id="details5">
+                <p class="definition"><strong>Definition:</strong> To make easier, to assist.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>Ease, smooth the way, simplify</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>Hamper, hinder, obstruct, impede</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• The Federal Reserve Board may lower interest rates in order to facilitate economic growth.</p>
+                    <p>• Her rise to power was facilitated by her influential friends.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 6: Incorrigible -->
+    <div class="slide" id="slide6">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb6">
+                <h1 class="word-title">Incorrigible</h1>
+                <p class="word-type">(Adjective)</p>
+            </div>
+            <div class="word-details" id="details6">
+                <p class="definition"><strong>Definition:</strong> Not able to be corrected; beyond control.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>Unruly, intractable, incurable, inveterate</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>Tractable, docile, curable, reparable</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• Criminals deemed incorrigible can expect to receive maximum sentences for their offenses against society.</p>
+                    <p>• He is always the class clown, and his teachers say he is incorrigible.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 7: Militant -->
+    <div class="slide" id="slide7">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb7">
+                <h1 class="word-title">Militant</h1>
+                <p class="word-type">(Adjective)</p>
+            </div>
+            <div class="word-details" id="details7">
+                <p class="definition"><strong>Definition:</strong> Given to fighting; active and aggressive in support of a cause; (n.) an activist.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>Truculent</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>Unassertive, peaceable, passive</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• In the struggle for civil rights, Martin Luther King, Jr., advocated peaceful rather than militant protest.</p>
+                    <p>• Elizabeth Cady Stanton was a militant in the fight for woman suffrage.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 8: Paramount -->
+    <div class="slide" id="slide8">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb8">
+                <h1 class="word-title">Paramount</h1>
+                <p class="word-type">(Adjective)</p>
+            </div>
+            <div class="word-details" id="details8">
+                <p class="definition"><strong>Definition:</strong> Chief in importance, above all others.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>Supreme, primary, dominant</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>Secondary, subordinate, ancillary</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• The safety of the passengers is paramount to the airline industry.</p>
+                    <p>• The patient's well-being was the doctor's paramount concern during the surgery.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 9: Rebut -->
+    <div class="slide" id="slide9">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb9">
+                <h1 class="word-title">Rebut</h1>
+                <p class="word-type">(Verb)</p>
+            </div>
+            <div class="word-details" id="details9">
+                <p class="definition"><strong>Definition:</strong> To offer arguments or evidence that contradict an assertion; to refute.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>Disprove, confute, shoot holes in</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>Confirm, corroborate, substantiate</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• He was able to rebut the accusations made against him with evidence of his innocence.</p>
+                    <p>• Attempts to rebut the myths could be easily batted away as a case of no smoke without fire.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 10: Reprimand -->
+    <div class="slide" id="slide10">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb10">
+                <h1 class="word-title">Reprimand</h1>
+                <p class="word-type">(Verb)</p>
+            </div>
+            <div class="word-details" id="details10">
+                <p class="definition"><strong>Definition:</strong> To scold; find fault with; (n.) a rebuke.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>(V.) Reproach; (n.) Reproof</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>(V.) Pat on the back</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• You'll get a five thousand pound fine and a severe reprimand for having police lights on your car in the UK.</p>
+                    <p>• When I misbehaved in school, my teacher sent me home with a written reprimand for my parents to sign.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 11: Servitude -->
+    <div class="slide" id="slide11">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb11">
+                <h1 class="word-title">Servitude</h1>
+                <p class="word-type">(Noun)</p>
+            </div>
+            <div class="word-details" id="details11">
+                <p class="definition"><strong>Definition:</strong> Slavery, forced labor.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>Bondage, thralldom</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>Liberty</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• My daughter has to work in servitude until she can earn enough money to replace the big-screened television she broke.</p>
+                    <p>• In the past, attempts to commit murder were punishable by penal servitude for life.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 12: Slapdash -->
+    <div class="slide" id="slide12">
+        <div class="slide-content vocab-slide">
+            <div class="word-orb" id="orb12">
+                <h1 class="word-title">Slapdash</h1>
+                <p class="word-type">(Adjective)</p>
+            </div>
+            <div class="word-details" id="details12">
+                <p class="definition"><strong>Definition:</strong> Careless and hasty.</p>
+                <div class="synonyms-antonyms">
+                    <div class="syn-ant-box">
+                        <h3>Synonyms</h3>
+                        <p>Cursory, perfunctory, slipshod</p>
+                    </div>
+                    <div class="syn-ant-box">
+                        <h3>Antonyms</h3>
+                        <p>Painstaking, thorough, in-depth</p>
+                    </div>
+                </div>
+                <div class="examples">
+                    <h3>Examples:</h3>
+                    <p>• We ran out of time and had to use a slapdash solution that failed to fix the problem.</p>
+                    <p>• Her slapdash approach to studying resulted in a poor grade on the exam.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 13: Quiz -->
+    <div class="slide" id="slide13">
+        <div class="slide-content quiz-slide">
+            <h1 class="neon-title">Test Your Knowledge: Vocab Quiz in Space!</h1>
+            <div class="quiz-container" id="quizContainer">
+                <div class="question-box" id="questionBox">
+                    <p class="question-text" id="questionText"></p>
+                    <div class="options" id="optionsContainer"></div>
+                    <button id="submitAnswer" class="submit-btn">Submit Answer</button>
+                </div>
+                <div class="quiz-results" id="quizResults" style="display: none;">
+                    <h2>Quiz Complete!</h2>
+                    <p class="score">Your Score: <span id="finalScore"></span></p>
+                    <button id="restartQuiz" class="restart-btn">Restart Quiz</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 14: Who is the Spy Game -->
+    <div class="slide" id="slide14">
+        <div class="slide-content spy-slide">
+            <h1 class="neon-title scary">Who is the Spy? – A Galactic Deception Game</h1>
+            <div class="spy-instructions">
+                <p>One of you is the 'Spy' – you know a secret word from Vocab Unit 5! The rest are 'Innocents' assigned a word. Ask yes/no questions to deduce the word. Vote to eliminate the Spy!</p>
+            </div>
+            <div class="timer-display" id="timerDisplay">4:00</div>
+            <div class="spy-grid" id="spyGrid"></div>
+            <div class="spy-controls">
+                <button id="resetSpyGame" class="spy-btn">Reset Game</button>
+                <button id="startVoting" class="spy-btn">Start Voting</button>
+            </div>
+            <div class="voting-section" id="votingSection" style="display: none;">
+                <h3>Vote for the Spy!</h3>
+                <div id="votingOptions"></div>
+                <button id="revealSpy" class="spy-btn">Reveal Spy</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 15: Reveal the Spy -->
+    <div class="slide" id="slide15">
+        <div class="slide-content">
+            <h1 class="neon-title">The Spy is Revealed!</h1>
+            <div class="reveal-container">
+                <p class="reveal-text" id="revealText">Click "Reveal Spy" on the previous slide to see the results!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 16: Goodbye -->
+    <div class="slide" id="slide16">
+        <div class="slide-content">
+            <h1 class="neon-title">Goodbye, Space Explorers!</h1>
+            <p class="subtitle">Thanks for joining our English session.</p>
+            <p class="subtext">May your vocab journey continue among the stars!</p>
+            <p class="session-end">Session End.</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
